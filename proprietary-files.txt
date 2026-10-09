@@ -24,6 +24,11 @@ vendor/etc/acdbdata/16118/Hdmi_cal.acdb
 vendor/etc/acdbdata/16118/Headset_cal.acdb
 vendor/etc/acdbdata/16118/Speaker_cal.acdb
 
+# Camera - device-specific 3A and its MCT loader, from R11 C.19 stock
+vendor/lib/libmmcamera2_mct_shimlayer.so
+vendor/lib/libmmcamera2_q3a_core.so
+vendor/lib/libmmcamera2_stats_modules.so
+
 # Camera Actuators
 vendor/lib/libactuator_ad5816g.so
 vendor/lib/libactuator_ad5823.so
@@ -2153,7 +2158,7 @@ vendor/lib/libmmcamera_qtech_f5670bq_eeprom.so
 vendor/lib/libmmcamera_rohm_brcg064gwz_3_eeprom.so
 vendor/lib/libmmcamera_s5k2l7.so
 vendor/lib/libmmcamera_s5k2l7sx.so
-vendor/lib/libmmcamera_s5k2p7sq.so
+vendor/lib/libmmcamera_s5k2p7sq.so|6c272205b52b4799ef67ea2cb6a051668593c444|415e5c660caae7f2ac85e6d5ee826dfc5a88858e
 vendor/lib/libmmcamera_s5k2p7sq_cat24c64_eeprom.so
 vendor/lib/libmmcamera_s5k2t7sm.so
 vendor/lib/libmmcamera_s5k2t7sp.so
@@ -2182,15 +2187,12 @@ vendor/lib/libmmcamera_sunny_q13v06k_eeprom.so
 vendor/lib/libmmcamera_sunny_q5v41b_eeprom.so
 
 # Camera config
-system/etc/camera/faceTpl0.rgb32:vendor/etc/camera/faceTpl0.rgb32
-system/etc/camera/faceTpl1.rgb32:vendor/etc/camera/faceTpl1.rgb32
-system/etc/camera/gasryuv.model:vendor/etc/camera/gasryuv.model
-system/etc/camera/skinSeg.model:vendor/etc/camera/skinSeg.model
-system/etc/camera/cp/CPCalibrationData.bin:vendor/etc/camera/cp/CPCalibrationData.bin
-system/etc/camera/cp/FusionCalibrationParams.bin:vendor/etc/camera/cp/FusionCalibrationParams.bin
-system/etc/camera/cp/SystemParamsBokeh.bin:vendor/etc/camera/cp/SystemParamsBokeh.bin
-system/etc/camera/cp/SystemParamsFusion.bin:vendor/etc/camera/cp/SystemParamsFusion.bin
-system/etc/camera/ashdr/ncf_pack.ncf:vendor/etc/camera/ashdr/ncf_pack.ncf
+system/etc/camera/gasryuv.model
+system/etc/camera/skinSeg.model
+system/etc/camera/cp/CPCalibrationData.bin
+system/etc/camera/cp/FusionCalibrationParams.bin
+system/etc/camera/cp/SystemParamsBokeh.bin
+system/etc/camera/cp/SystemParamsFusion.bin
 vendor/etc/camera/camera_config.xml
 vendor/etc/camera/csidtg_camera.xml
 vendor/etc/camera/csidtg_chromatix.xml
